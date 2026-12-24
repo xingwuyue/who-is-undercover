@@ -1,0 +1,6 @@
+# Optional Python dependencies for cloud voice in tools/voice/voices.py (Python 3.10+).
+# Local CosyVoice also imports torch, numpy, soundfile, wetext, onnxruntime and scipy
+# from the CosyVoice environment. Those packages are not pinned in this repository.
+fastapi==0.162.7
+uvicorn==0.54.0
+websockets==17.4

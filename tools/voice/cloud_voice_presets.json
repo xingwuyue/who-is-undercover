@@ -1,0 +1,102 @@
+[
+  {
+    "id": "char_01",
+    "name": "林知夏",
+    "gender": "f",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanrou_v3",
+    "voice_name": "龙安柔",
+    "description": "温柔闺蜜女",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_02",
+    "name": "陆景辰",
+    "gender": "m",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanyang",
+    "voice_name": "龙安洋",
+    "description": "阳光男声",
+    "supports_instruction": true
+  },
+  {
+    "id": "char_03",
+    "name": "沈墨璃",
+    "gender": "f",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanwen_v3",
+    "voice_name": "龙安温",
+    "description": "优雅知性女",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_04",
+    "name": "程亦安",
+    "gender": "m",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanlang_v3",
+    "voice_name": "龙安朗",
+    "description": "清爽利落男",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_05",
+    "name": "苏晚晴",
+    "gender": "f",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longwan_v3",
+    "voice_name": "龙婉",
+    "description": "细腻柔声女",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_06",
+    "name": "周砚",
+    "gender": "m",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longtian_v3",
+    "voice_name": "龙天",
+    "description": "磁性理智男",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_07",
+    "name": "许星澜",
+    "gender": "f",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanhuan",
+    "voice_name": "龙安欢",
+    "description": "欢脱元气女",
+    "supports_instruction": true
+  },
+  {
+    "id": "char_08",
+    "name": "江屿",
+    "gender": "m",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanyun_v3",
+    "voice_name": "龙安昀",
+    "description": "居家暖男",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_09",
+    "name": "白予川",
+    "gender": "m",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanzhi_v3",
+    "voice_name": "龙安智",
+    "description": "睿智轻熟男",
+    "supports_instruction": false
+  },
+  {
+    "id": "char_10",
+    "name": "叶凌音",
+    "gender": "f",
+    "model": "cosyvoice-v3-flash",
+    "voice_id": "longanling_v3",
+    "voice_name": "龙安灵",
+    "description": "灵动女声",
+    "supports_instruction": false
+  }
+]

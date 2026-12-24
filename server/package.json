@@ -1,0 +1,8 @@
+{
+  "name": "mask6-host",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node index.js", "test": "node --test host.test.js" }
+}
